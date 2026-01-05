@@ -1,0 +1,71 @@
+body {
+    margin: 10px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+        }
+    to {
+        transform: rotate(360deg);}}
+
+.avatar {
+    width: 150px;
+    border: 5px double #d34f73;
+    border-radius: 50mm;
+    animation-name: spin;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+.avatar:hover{
+    background-color: #fff75e;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: end;
+    background: #dbbea1;
+    color: #3f292b;
+    text-shadow: 1px 1px 999px #3f292b, 0 0 25px #d34f73, 0 0 5px #d34f73;
+    border: 10px ridge #a37b73;
+    border-top-color:#550c18;
+    border-left-color: #550c18;
+    border-radius: 10mm;
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
